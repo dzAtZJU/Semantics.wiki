@@ -1,0 +1,1 @@
+Code Quality: https://app.codacy.com/manual/dzAtZJU/Semantics/files
